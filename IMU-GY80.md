@@ -21,13 +21,13 @@ Mais informações podem ser encontradas nesse [link](http://www.arduinoecia.com
 
 # Estimando orientação com a GY-80
 
-Usar apenas a IMU para estimar a posição é impratícavel, como pode é explicado nesse [link] (http://www.chrobotics.com/library/accel-position-velocity). Um erro de um grau do cálculo do vetor gravidade pode levar a um erro de posição de cerca de 17.1 metros em um intervalo de 10 segundos. Por isso, a IMU será utilizada para calcular a orientação do robô no espaço em relação ao ângulo yaw-pitch-row (Z-Y-X).
+Usar apenas a IMU para estimar a posição é impratícavel, como é explicado nesse [link] (http://www.chrobotics.com/library/accel-position-velocity). Um erro de um grau do cálculo do vetor gravidade pode levar a um erro de posição de cerca de 17.1 metros em um intervalo de 10 segundos. Por isso, a IMU será utilizada para calcular a orientação do robô no espaço em relação ao ângulo yaw-pitch-row (Z-Y-X).
 
  ![Yaw](https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Aileron_yaw.gif/220px-Aileron_yaw.gif) ![Pitch](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Aileron_pitch.gif/220px-Aileron_pitch.gif) ![Roll](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Aileron_roll.gif/220px-Aileron_roll.gif)
 
 Isso é um tipo de ângulo de euler, no qual o sistema de coordenadas de rotação se mantém constante, independente da orientação do corpo.
 
-O código usado para obter os ângulos yaw-pitch-roll foi esse <https://github.com/vshymanskyy/GY80>. Ele precisa de algumas bibliotecas já prontas para lidar com os CIs do sensor. Eles são:
+O código usado para obter os ângulos yaw-pitch-roll foi esse <https://github.com/vshymanskyy/GY80>. Ele precisa de algumas bibliotecas já prontas para lidar com os CIs do sensor. Elas são:
 * [L3G4200D](https://github.com/pololu/l3g4200d-arduino)
 * [BMP085](https://github.com/adafruit/Adafruit-BMP085-Library) (é preciso mudar o nome do .cpp e .h para BMP085, inclusive o #include dentro do .cpp)
 
@@ -47,6 +47,15 @@ Os componentes são:
 * 4 Pinos machos
 * 1 resistor entre 330 a 620 Ohms
 * 1 LED Vermelho 5mm
+
+O circuito que deve ser feito na placa pode ser visto na imagem abaixo.
+![Circuito](https://github.com/UnbDroid/Robocore2016/blob/master/Imagens/PlacaIMU_pcb.png)
+[[my internal link|internal-ref]]
+Os pinos de entrada na placa (os 4 pinos agrupados no meio), são em relação a imagem, de cima para baixo:
+* A alimentação da placa(**no máximo 35V, no mínimo 5V**)
+* O Ground
+* O SLC
+* O SDA
 
 #Referências
 1. [Arduino e Cia](http://www.arduinoecia.com.br/2014/09/sensor-gy-80-acelerometro-bussola-barometro.html). Consultado em 30/05/2016 

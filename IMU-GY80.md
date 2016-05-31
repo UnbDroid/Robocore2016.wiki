@@ -35,8 +35,18 @@ Nesse [tutorial](https://github.com/ptrbrtz/razor-9dof-ahrs/wiki/Tutorial) é ex
 
 Ele usa 9 DOFs para calcular os ângulos, deve-se estudar ainda exatamente como ele faz isso.
 
-## Módulo IMU
+# Placa para o sensor IMU
+![Placa](https://github.com/UnbDroid/Robocore2016/blob/master/Imagens/IMUPinos.bmp)
 
+Foi criada uma placa para abrigar o sensor, facilitar a verificação de funcionalidade, a acesso aos pinos corretos, a troca do sensor, aumentar a sua proteção e garantir que ele está sendo alimentado com a tensão correta (5v). 
+
+Os componentes são:
+* IMU GY-80
+* Regulador de tensão(7805CT) de 5v 
+* 10 Pinos fêmeas
+* 4 Pinos machos
+* 1 resistor entre 330 a 620 Ohms
+* 1 LED Vermelho 5mm
 
 #Referências
 1. [Arduino e Cia](http://www.arduinoecia.com.br/2014/09/sensor-gy-80-acelerometro-bussola-barometro.html). Consultado em 30/05/2016 

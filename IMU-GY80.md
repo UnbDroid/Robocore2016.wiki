@@ -50,12 +50,17 @@ Os componentes são:
 
 O circuito que deve ser feito na placa pode ser visto na imagem abaixo.
 ![Circuito](https://github.com/UnbDroid/Robocore2016/blob/master/Imagens/PlacaIMU_pcb.png)
-[[my internal link|internal-ref]]
+
 Os pinos de entrada na placa (os 4 pinos agrupados no meio), são em relação a imagem, de cima para baixo:
 * A alimentação da placa(**no máximo 35V, no mínimo 5V**)
 * O Ground
 * O SLC
 * O SDA
 
+Os pinos SLC e SDA devem obedecer a pinagem mostrada no primeiro tópico.
+
+**Nota: é importante lembrar que o Arduino e o módulo devem possuir o mesmo ground. Caso contrário, há perda de referência.**
+
+O modelo 3D da placa se encontra [aqui](https://drive.google.com/open?id=0B-miZmAunwnvMUZyX3NZT3EtdVU) e o modelo no fritzing da placa se encontra [aqui](https://drive.google.com/open?id=0B-miZmAunwnvRWRzNU9aaUJJd2c).
 #Referências
 1. [Arduino e Cia](http://www.arduinoecia.com.br/2014/09/sensor-gy-80-acelerometro-bussola-barometro.html). Consultado em 30/05/2016 

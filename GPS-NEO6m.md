@@ -1,6 +1,6 @@
 # Sensor GPS NEO-6m
 
-# Pinagem do GPS
+## Pinagem do GPS
 *GND - Use este pino para alimentar o sensor com 5V
 *RX - entrada de dados serial
 *TX - saida de dados serial
